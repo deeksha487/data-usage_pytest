@@ -1,6 +1,13 @@
-area = input("Enter Parking Area Name: ")
-total = int(input("Enter Total Parking Slots: "))
-occupied = int(input("Enter Occupied Slots: "))
+import sys
+
+if len(sys.argv) == 4:
+    area = sys.argv[1]
+    total = int(sys.argv[2])
+    occupied = int(sys.argv[3])
+else:
+    area = input("Enter Parking Area Name: ")
+    total = int(input("Enter Total Parking Slots: "))
+    occupied = int(input("Enter Occupied Slots: "))
 
 available = total - occupied
 
